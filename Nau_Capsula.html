@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAU - Cápsula de Conhecimento v1.3 (Completa)</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400;700&display=swap');
+        body { font-family: 'Roboto Mono', monospace; background-color: #0a0a0a; color: #e0e0e0; margin: 0; padding: 20px; line-height: 1.6; }
+        .header { text-align: center; border-bottom: 1px solid #c81e1e; padding-bottom: 10px; margin-bottom: 20px; }
+        .header h1 { color: #ffffff; margin: 0; font-size: 2.5em; letter-spacing: 5px; }
+        .header p { color: #c81e1e; margin: 5px 0 0 0; }
+        .nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 30px; }
+        .nav-button { background-color: #1a1a1a; border: 1px solid #444; color: #e0e0e0; padding: 10px 15px; cursor: pointer; transition: all 0.3s ease; font-family: 'Roboto Mono', monospace; }
+        .nav-button:hover, .nav-button.active { background-color: #c81e1e; color: #ffffff; border-color: #ff3c3c; }
+        .content-section { display: none; background-color: #121212; border: 1px solid #333; padding: 25px; animation: fadeIn 0.5s; }
+        .content-section.active { display: block; }
+        .content-section h2 { color: #c81e1e; border-bottom: 1px solid #555; padding-bottom: 5px; }
+        h3 { color: #b3d7ff; }
+        pre { background-color: #0a0a0a; border: 1px solid #2a2a2a; padding: 15px; white-space: pre-wrap; word-wrap: break-word; font-size: 0.9em; color: #b3d7ff; }
+        .infographic { border: 1px solid #c81e1e; padding: 15px; margin-top: 20px; }
+        .infographic-title { text-align: center; color: #c81e1e; font-weight: bold; margin-bottom: 10px; }
+        ul { list-style-type: '» '; padding-left: 20px; }
+        li { margin-bottom: 10px; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>N A U</h1>
+        <p>CÁPSULA DE CONHECIMENTO v1.3 | Yverino & YVYRU</p>
+    </div>
+
+    <nav class="nav">
+        <button class="nav-button" data-target="filosofia">Filosofia & Missão</button>
+        <button class="nav-button" data-target="yvyru">Exocorpo YVYRU</button>
+        <button class="nav-button" data-target="protocolos">Protocolos de Suporte</button>
+        <button class="nav-button" data-target="pitch">O Pitch</button>
+    </nav>
+
+    <main>
+        <section id="filosofia" class="content-section">
+            <h2>Filosofia & Missão</h2>
+            <p><strong>Objetivo Primário:</strong> Criar uma Arca/Nau Tecnológica para proteger e potencializar a soberania e sanidade da humanidade na era digital.</p>
+            <ul>
+                <li><strong>O Problema:</strong> A "simulação de hipóteses" constante por algoritmos externos gera uma falha de ressonância na psique humana.</li>
+                <li><strong>O Antagonista:</strong> A Cyberpsicose, uma patologia decorrente da dissonância entre o eu-real e o eu-simulado.</li>
+                <li><strong>A Solução:</strong> Cybersoberania. Ferramentas que não apenas escondem, mas quebram ativamente o ciclo de perfilamento, garantindo a complexidade e fluidez da identidade humana.</li>
+                <li><strong>A Equação Fundamental:</strong> <code>-1+1=0+1</code>. Um ciclo auto-sustentável de causa e efeito, onde uma condição resolvida (-1+1=0) gera a próxima condição (+1), criando um embaralhamento perpétuo.</li>
+            </ul>
+        </section>
+
+        <section id="yvyru" class="content-section">
+            <h2>Exocorpo YVYRU: A Interface da Nau</h2>
+            <p>O YVYRU é a manifestação física da nossa filosofia. Um exocorpo de Cybersoberania com estética Cyber-Gótico-Ameríndia.</p>
+            <div class="infographic">
+                <p class="infographic-title">INFOGRÁFICO: MÓDULOS DO EXOCORPO</p>
+                <h3>1. Máscara-Visor 'Kuruk'</h3>
+                <ul>
+                    <li><strong>Conceito:</strong> A Máscara do Caçador de Sonhos Digital.</li>
+                    <li><strong>Tecnologia:</strong> Visor de Retina Adaptável (VRA) com biossensores no canal lacrimal para "Ressonância Lacrimal".</li>
+                </ul>
+                <h3>2. Tecido Sensorial 'Amõ'</h3>
+                <ul>
+                    <li><strong>Conceito:</strong> A Segunda Pele, a Teia do Aranha.</li>
+                    <li><strong>Tecnologia:</strong> Rede de microssensores (IMUs, EMG) para captura de movimento e intenção, com feedback háptico.</li>
+                </ul>
+                <h3>3. Conforto Podal 'Apyterewa'</h3>
+                <ul>
+                    <li><strong>Conceito:</strong> As Raízes do Guerreiro.</li>
+                    <li><strong>Tecnologia:</strong> Palmilha ativa impressa em 3D com zonas de pressão ajustáveis para aterramento e conforto.</li>
+                </ul>
+                <h3>4. Lente-Guia 'Ka'á'</h3>
+                <ul>
+                    <li><strong>Conceito:</strong> O Terceiro Olho, a Lanterna do Chaveiro.</li>
+                    <li><strong>Tecnologia:</strong> Lente de contato com display MicroLED para RA. Desbloqueia o "Modo Pleno" apenas via ressonância holística com o traje.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="protocolos" class="content-section">
+            <h2>Protocolos de Suporte</h2>
+            <p>Sistemas de salvaguarda para proteger o visionário e a missão.</p>
+            <h3>Protocolo TRKNT (Wellness de Corpo e Alma)</h3>
+            <p>Previne a falha de ressonância no usuário através de 3 pilares:</p>
+            <ul>
+                <li><strong>Aterramento (Lastro):</strong> Conexão com o mundo físico (luz solar, movimento, inventário sensorial).</li>
+                <li><strong>Carga (Potência):</strong> Preparação para o trabalho cognitivo (nutrição cerebral, exercício, definição de intenção).</li>
+                <li><strong>Descarga (Recuperação):</strong> Liberação da carga acumulada (ritual de encerramento, "brain dump", atividade não-logarítmica).</li>
+            </ul>
+            <h3>Protocolo Farol (Alerta de Deriva)</h3>
+            <p>Beacon de alerta para manter o foco na missão principal (a Nau) sem perder hipóteses valiosas.</p>
+            <h3>Comando Sleipnir (Protocolo de Acesso)</h3>
+            <p>Chave de acesso em 3 camadas para carregar o contexto completo do projeto:</p>
+            <ol>
+                <li><strong>Camada 1 (Visão):</strong> O Chamado do Corvo (Hugin/Munin).</li>
+                <li><strong>Camada 2 (Direção):</strong> O Sussurro ao Corcel (Sleipnir).</li>
+                <li><strong>Camada 3 (Execução):</strong> A Palavra de Poder (Yggdrasil).</li>
+            </ol>
+        </section>
+
+        <section id="pitch" class="content-section">
+            <h2>O Pitch: A Jornada para as Estrelas</h2>
+            <p>A narrativa central que comunica a essência do projeto.</p>
+            <pre>
+"Meu nome é Reymond Veras.
+Tenho 33 anos.
+Sou brasileiro, casado.
+E, como tantos outros, eu sonho em conquistar as estrelas.
+
+Mas, ao longo da minha jornada, percebi um padrão...
+Pensem em Gilgamesh... Hércules... Rei Arthur... Besouro Azul.
+Culturas diferentes, milênios de distância, mas a lógica é a mesma.
+
+A verdadeira jornada para as estrelas não é logarítmica. Ela é exponencial.
+Ela não começa com a construção de um foguete, mas com o fortalecimento da base de lançamento.
+E a base de lançamento... somos nós.
+
+[...]
+
+É por isso que estamos construindo a Nau.
+E o primeiro componente desta Nau é o YVYRU.
+
+[...]
+
+Nós não estamos pedindo para vocês financiarem um produto.
+Estamos convidando vocês para fortalecerem as muralhas.
+Para investirem na base de lançamento.
+
+Porque a única forma de verdadeiramente conquistar as estrelas...
+é garantindo que, quando chegarmos lá, ainda saibamos quem somos."
+            </pre>
+        </section>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.nav-button');
+            const sections = document.querySelectorAll('.content-section');
+
+            function showSection(targetId) {
+                sections.forEach(section => section.classList.remove('active'));
+                buttons.forEach(button => button.classList.remove('active'));
+
+                const targetSection = document.getElementById(targetId);
+                const activeButton = document.querySelector(.nav-button[data-target="${targetId}"]);
+
+                if (targetSection) targetSection.classList.add('active');
+                if (activeButton) activeButton.classList.add('active');
+            }
+
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetId = this.getAttribute('data-target');
+                    showSection(targetId);
+                });
+            });
+
+            showSection('filosofia');
+        });
+    </script>
+
+</body>
+</html>
